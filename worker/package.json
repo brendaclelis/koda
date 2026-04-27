@@ -1,0 +1,14 @@
+{
+  "name": "koda-proxy",
+  "private": true,
+  "scripts": {
+    "dev": "WRANGLER_SEND_METRICS=false wrangler dev",
+    "deploy": "WRANGLER_SEND_METRICS=false wrangler deploy",
+    "check": "WRANGLER_SEND_METRICS=false wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "node-addon-api": "^8.7.0",
+    "node-gyp": "^12.3.0",
+    "wrangler": "^4.85.0"
+  }
+}

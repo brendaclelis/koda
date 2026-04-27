@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" preserveAspectRatio="xMidYMid meet" role="img" aria-label="KODA — macOS menu-bar AI companion">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0f0e"/>
+      <stop offset="1" stop-color="#171918"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="0.18" cy="0.5" r="0.35">
+      <stop offset="0" stop-color="#D97706" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="kShaft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="360" fill="url(#bgGrad)"/>
+  <rect width="1280" height="360" fill="url(#amberGlow)"/>
+
+  <!-- Top amber accent line -->
+  <rect x="0" y="0" width="1280" height="2" fill="#D97706" opacity="0.45"/>
+
+  <!-- K mark (architectural: shaft + tapered diagonals + junction node) -->
+  <g transform="translate(140, 90)">
+    <!-- Lower diagonal (drawn first, deeper amber) -->
+    <polygon points="34,90 50,90 188,180 188,180" fill="#B45309"/>
+    <!-- Upper diagonal -->
+    <polygon points="34,90 50,90 188,0 188,0" fill="#B45309"/>
+    <!-- Vertical shaft (bright amber, on top) -->
+    <rect x="0" y="0" width="42" height="180" rx="21" ry="21" fill="url(#kShaft)"/>
+    <!-- Junction node (negative space dot) -->
+    <circle cx="34" cy="90" r="4" fill="#0d0f0e"/>
+  </g>
+
+  <!-- KODA wordmark -->
+  <text x="420" y="170" font-family="-apple-system, system-ui, 'Helvetica Neue', sans-serif" font-size="120" font-weight="900" fill="#ECEEED" letter-spacing="22">KODA</text>
+
+  <!-- Tagline -->
+  <text x="424" y="218" font-family="-apple-system, system-ui, 'Helvetica Neue', sans-serif" font-size="20" font-weight="500" fill="#6B736F" letter-spacing="3">macOS menu-bar AI companion</text>
+
+  <!-- Bottom-right precision marks -->
+  <g transform="translate(1200, 320)" opacity="0.5">
+    <line x1="0" y1="0" x2="20" y2="0" stroke="#D97706" stroke-width="1.5"/>
+    <line x1="0" y1="-10" x2="0" y2="10" stroke="#D97706" stroke-width="1.5"/>
+  </g>
+
+  <!-- Status dots (top-right, amber pulse aesthetic) -->
+  <g transform="translate(1200, 40)">
+    <circle cx="0" cy="0" r="3" fill="#D97706"/>
+    <circle cx="14" cy="0" r="3" fill="#D97706" opacity="0.55"/>
+    <circle cx="28" cy="0" r="3" fill="#D97706" opacity="0.30"/>
+  </g>
+
+  <!-- Bottom border line (gradient amber → transparent) -->
+  <defs>
+    <linearGradient id="footLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D97706" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#D97706" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="358" width="1280" height="2" fill="url(#footLine)"/>
+</svg>

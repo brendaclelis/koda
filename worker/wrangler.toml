@@ -1,0 +1,7 @@
+name = "koda-proxy"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+# Optional: only used when /tts is routed through this Worker.
+ELEVENLABS_VOICE_ID = "kPzsL2i3teMYv0FxEYQ6"
