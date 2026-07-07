@@ -12,22 +12,22 @@ KODA is a menu-bar AI companion for macOS. Hold `⌃⌥` to talk or type into th
 
 ## Features
 
-- **Push-to-talk + text** — voice or typing. Screenshots attach when permission is granted; otherwise the request is text-only.
+- **Push-to-talk + text** — voice or typing. Accessibility, Screen Recording, and Screen Content are required for screen-aware help; Microphone is only required for voice input.
 - **Pointing** — `[POINT:x,y:label]` from the model flies the cursor to that pixel.
 - **Provider + model picker** in the panel: claude · sonnet 4.6, claude · opus 4.7, gpt-4o, gpt-4o-mini, gemini · 2.5 pro/flash, or `auto` capability routing.
 - **Inline API config** — collapsible `api keys` section. One gateway base URL + token (auto-suffixed `/anthropic`, `/openai`, `/gemini`) or per-provider direct overrides.
 - **Universal Teacher Mode** — `modo professor` becomes a one-step-at-a-time tutor over anything visible: codebase, app, document, site, image, design, workflow.
-- **Local voice output** — VibeVoice Realtime by default; OpenAI TTS, ElevenLabs, and macOS speech as fallbacks.
+- **Voice output picker** — macOS speech by default for first-run reliability, with VibeVoice Realtime, OpenAI TTS, and ElevenLabs selectable in the panel.
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/blynxen/koda.git
+git clone https://github.com/brendaclelis/koda.git
 cd koda
 open leanring-buddy.xcodeproj
 ```
 
-In Xcode: select the `leanring-buddy` scheme, set your signing team if asked, and `⌘R`. Grant the macOS permissions when prompted. Click the K in the menu bar, expand `api keys`, paste your gateway base URL + token (or a direct provider key), and start talking.
+In Xcode: select the `leanring-buddy` scheme, set your signing team if asked, and `⌘R`. Grant Accessibility, Screen Recording, and Screen Content when prompted. Grant Microphone only if you want push-to-talk voice input. Click the K in the menu bar, expand `api keys`, paste your gateway base URL + token (or a direct provider key), and start typing or talking.
 
 > The folder/scheme name `leanring-buddy` is intentional — renaming it invalidates macOS TCC permission grants.
 

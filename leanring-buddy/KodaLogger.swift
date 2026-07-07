@@ -10,7 +10,7 @@ import Foundation
 import os
 
 nonisolated enum KodaLogger {
-    private static let logger = Logger(subsystem: "com.blynxen.koda", category: "app")
+    private static let logger = Logger(subsystem: "com.brendaclelis.koda", category: "app")
 
     static func info(_ event: String, metadata: [String: String] = [:]) {
         logger.info("\(formatted(event: event, metadata: metadata), privacy: .public)")
